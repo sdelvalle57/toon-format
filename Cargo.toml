@@ -1,0 +1,31 @@
+[package]
+name = "toon-format"
+version = "0.1.0"
+edition = "2021"
+authors = ["D'SantiFi <dsantifi@gmail.com>"]
+description = "Token-Oriented Object Notation (TOON) parser and serializer for Rust"
+license = "MIT"
+repository = "https://github.com/dsantifi/toon-format"
+documentation = "https://docs.rs/toon-format"
+readme = "README.md"
+keywords = ["toon", "serialization", "parser", "json", "llm"]
+categories = ["encoding", "parser-implementations", "data-structures"]
+rust-version = "1.70"
+exclude = [".github", "*.md", "!README.md", "!LICENSE"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"], optional = true }
+serde_json = { version = "1.0", optional = true }
+indexmap = "2.0"
+thiserror = "2.0"
+
+[dev-dependencies]
+serde_json = "1.0"
+
+[features]
+default = ["serde", "json"]
+serde = ["dep:serde"]
+json = ["dep:serde_json"]
+
+[profile.release]
+lto = true
