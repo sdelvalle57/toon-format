@@ -1,4 +1,4 @@
-use toon_format::{parse, to_string};
+use toon_format_rs::{parse, to_string};
 
 fn main() {
     // Parse a TOON document
@@ -15,7 +15,7 @@ hikes[3]{id,name,distanceKm,elevationGain,companion,wasSunny}:
     let value = parse(input).expect("Failed to parse TOON");
     // Debug: print tokens
     /*
-    let lexer = toon_format::Lexer::new(input);
+    let lexer = toon_format_rs::Lexer::new(input);
     let tokens = lexer.lex().unwrap();
     println!("Tokens: {:?}", tokens);
     */

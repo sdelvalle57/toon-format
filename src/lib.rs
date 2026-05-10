@@ -7,7 +7,7 @@
 //! ## Quick Start
 //!
 //! ```rust
-//! use toon_format::{parse, to_string, Value};
+//! use toon_format_rs::{parse, to_string, Value};
 //!
 //! // Parse TOON string
 //! let input = r#"id: 123

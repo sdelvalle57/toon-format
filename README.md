@@ -1,7 +1,7 @@
 # TOON Format - Token-Oriented Object Notation
 
-[![Crates.io](https://img.shields.io/crates/v/toon-format)](https://crates.io/crates/toon-format)
-[![Docs.rs](https://docs.rs/toon-format/badge.svg)](https://docs.rs/toon-format)
+[![Crates.io](https://img.shields.io/crates/v/toon-format-rs)](https://crates.io/crates/toon-format-rs)
+[![Docs.rs](https://docs.rs/toon-format-rs/badge.svg)](https://docs.rs/toon-format-rs)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A Rust implementation of the **TOON (Token-Oriented Object Notation)** format.
@@ -20,7 +20,7 @@ TOON is a compact, human-readable serialization format designed specifically to 
 ## Quick Start
 
 ```rust
-use toon_format::{parse, to_string, Value};
+use toon_format_rs::{parse, to_string, Value};
 
 // Parse TOON string
 let input = r#"id: 123
@@ -107,7 +107,7 @@ hikes[3]{id,name,distanceKm,elevationGain,companion,wasSunny}:
 ## JSON Interoperability
 
 ```rust
-use toon_format::{json_to_toon, toon_to_json};
+use toon_format_rs::{json_to_toon, toon_to_json};
 
 // Convert JSON to TOON
 let json = r#"{"id":123,"name":"Alice"}"#;
@@ -123,7 +123,7 @@ Add to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-toon-format = "0.1"
+toon-format-rs = "0.1"
 ```
 
 ## Why TOON?

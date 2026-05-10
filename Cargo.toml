@@ -1,12 +1,12 @@
 [package]
-name = "toon-format"
+name = "toon-format-rs"
 version = "0.1.0"
 edition = "2021"
 authors = ["D'SantiFi <dsantifi@gmail.com>"]
 description = "Token-Oriented Object Notation (TOON) parser and serializer for Rust"
 license = "MIT"
 repository = "https://github.com/dsantifi/toon-format"
-documentation = "https://docs.rs/toon-format"
+documentation = "https://docs.rs/toon-format-rs"
 readme = "README.md"
 keywords = ["toon", "serialization", "parser", "json", "llm"]
 categories = ["encoding", "parser-implementations", "data-structures"]

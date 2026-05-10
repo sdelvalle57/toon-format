@@ -129,7 +129,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "toon-format"
+name = "toon-format-rs"
 version = "0.1.0"
 dependencies = [
  "indexmap",
