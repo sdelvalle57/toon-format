@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"enum":["Delimiter"],"fn":["to_string","to_string_pretty"],"struct":["SerializeOptions","Serializer"]};

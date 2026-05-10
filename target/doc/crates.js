@@ -1,2 +1,0 @@
-window.ALL_CRATES = ["equivalent","hashbrown","indexmap","itoa","memchr","proc_macro2","quote","serde","serde_core","serde_derive","serde_json","syn","thiserror","thiserror_impl","toon_format","unicode_ident","zmij"];
-//{"start":21,"fragment_lengths":[12,12,11,7,9,14,8,8,13,15,13,6,12,17,14,16,7]}
